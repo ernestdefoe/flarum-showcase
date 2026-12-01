@@ -54,7 +54,11 @@
                 "name": "fas fa-star",
                 "backgroundColor": "#e9b949",
                 "color": "#222"
-            }
+            },
+            "optional-dependencies": [
+                "ernestdefoe/gh-readme",
+                "flarum/sticky"
+            ]
         }
     },
     "minimum-stability": "beta",
