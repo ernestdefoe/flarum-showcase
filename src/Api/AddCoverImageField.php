@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Showcase\Api;
+namespace ErnestDefoe\Showcase\Api;
 
-use Ernestdefoe\Showcase\CoverImage\Resolver;
-use Ernestdefoe\Showcase\Showcase\Qualifier;
+use ErnestDefoe\Showcase\CoverImage\Resolver;
+use ErnestDefoe\Showcase\Showcase\Qualifier;
 use Flarum\Api\Schema;
 use Flarum\Discussion\Discussion;
 use Illuminate\Database\Eloquent\Collection;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Showcase\Showcase;
+namespace ErnestDefoe\Showcase\Showcase;
 
 use Flarum\Discussion\Discussion;
 use Flarum\Settings\SettingsRepositoryInterface;

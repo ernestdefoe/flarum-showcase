@@ -1,7 +1,7 @@
 <?php
 
-use Ernestdefoe\Showcase\Api\AddCoverImageField;
-use Ernestdefoe\Showcase\Showcase\ApiSort;
+use ErnestDefoe\Showcase\Api\AddCoverImageField;
+use ErnestDefoe\Showcase\Showcase\ApiSort;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Api\Sort\SortColumn;
 use Flarum\Extend;

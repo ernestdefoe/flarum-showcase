@@ -19,12 +19,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Showcase\\": "src/"
-        }
+            "ErnestDefoe\\Showcase\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Showcase\\Tests\\": "tests/"
+            "ErnestDefoe\\Showcase\\Tests\\": "tests/"
         }
     },
     "require-dev": {

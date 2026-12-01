@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Showcase\CoverImage;
+namespace ErnestDefoe\Showcase\CoverImage;
 
 use Flarum\Discussion\Discussion;
 use Flarum\Post\CommentPost;
