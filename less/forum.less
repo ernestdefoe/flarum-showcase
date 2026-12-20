@@ -76,8 +76,8 @@
 
 .ShowcaseCarousel-nav:hover { transform: translateY(-50%) scale(1.06); }
 .ShowcaseCarousel-nav:active { transform: translateY(-50%) scale(0.94); }
-.ShowcaseCarousel-nav--prev { left: -14px; }
-.ShowcaseCarousel-nav--next { right: -14px; }
+.ShowcaseCarousel-nav--prev { inset-inline-start: -14px; }
+.ShowcaseCarousel-nav--next { inset-inline-end: -14px; }
 
 // Grid
 .ShowcaseGrid {
@@ -130,7 +130,7 @@
 .ShowcaseCard-tags {
   position: absolute;
   top: 10px;
-  left: 10px;
+  inset-inline-start: 10px;
   display: flex;
   gap: 6px;
   align-items: center;

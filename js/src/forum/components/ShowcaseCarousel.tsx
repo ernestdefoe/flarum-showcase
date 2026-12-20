@@ -21,7 +21,9 @@ export default class ShowcaseCarousel extends Component<Attrs> {
     if (!this.trackEl) return;
     const firstCard = this.trackEl.querySelector('.ShowcaseCard') as HTMLElement | null;
     const step = firstCard ? firstCard.getBoundingClientRect().width + 14 : 300;
-    this.trackEl.scrollBy({ left: dir * step * 2, behavior: 'smooth' });
+    // Right to left, the next cards are on the left.
+    const reading = getComputedStyle(this.trackEl).direction === 'rtl' ? -1 : 1;
+    this.trackEl.scrollBy({ left: reading * dir * step * 2, behavior: 'smooth' });
   }
 
   view() {
